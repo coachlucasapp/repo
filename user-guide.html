@@ -7,8 +7,8 @@
 <meta name="description" content="A plain-language guide to Coach Lucas: workouts, macros, weigh-ins, insights, Apple Watch, and trainer tools.">
 <!-- Deploy marker: which app version this guide reflects, and when it was last mirrored to the site.
      Bump BOTH on every guide push so we can tell at a glance what's live (grep/WebFetch these metas). -->
-<meta name="guide-app-version" content="1.1">
-<meta name="guide-updated" content="2026-08-24">
+<meta name="guide-app-version" content="1.2">
+<meta name="guide-updated" content="2026-09-08">
 <style>
   :root { color-scheme: light dark; }
   body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -53,7 +53,7 @@
       toward your history, records, and trends exactly like a planned day.</li>
     <li><strong>Pick or build a program.</strong> Tap a ready-made split (Push/Pull/Legs, Upper/Lower, Full
       Body, Body-Part Split, or a dumbbell-only Hotel/Travel routine) in a 30/45/60-minute length, or
-      <strong>Build</strong> your own days from the exercise library (90+ movements). Drag to reorder days
+      <strong>Build</strong> your own days from the exercise library (180+ movements). Drag to reorder days
       or exercises (tap <strong>Edit</strong>), and give each day a weekly schedule so your "Today's
       workout" is ready when you open the app.</li>
     <li><strong>Keep more than one program.</strong> Tap <strong>Programs / Manage</strong> to hold several
@@ -69,6 +69,16 @@
     <li><strong>Advanced set types.</strong> With advanced tools on, tag a set as a <strong>drop set</strong>,
       <strong>rest-pause</strong>, or <strong>myo-reps</strong> — they count as volume without being
       mistaken for a new working set. <span class="pro">PRO</span></li>
+    <li><strong>Timed sets.</strong> Some work is measured in seconds rather than reps — a plank or dead
+      hang, a loaded stretch, a carry, soft-tissue work. When a program prescribes one, the card reads e.g.
+      <strong>3 × 30s</strong> and the logger asks you for <strong>seconds</strong> instead of reps. It
+      counts as a completed set and ticks your Exercise basic for the day, but it stays out of tonnage,
+      personal records and estimated-1RM on purpose: a hold has no rep count to work those out from.
+      (Free.)</li>
+    <li><strong>Per-side work says so.</strong> Where a program prescribes per side — split squats,
+      lunges, single-arm rows, Pallof presses — the card reads <strong>3 × 10 /side</strong> (or
+      &ldquo;3 × 30s /side&rdquo;). It's a label on the plan: what you log and how your volume is counted
+      are unchanged.</li>
     <li><strong>Rest timer.</strong> When you finish a set, the timer starts. It keeps running even if you
       lock your phone or leave the app, and sends a notification when rest is up. (Allow notifications
       when asked.)</li>
@@ -91,7 +101,8 @@
       name with its own history.</li>
     <li><strong>Supersets.</strong> Two exercises done back to back. Where your program pairs them the card
       shows <strong>Superset with …</strong> and the app runs it — log a set, it moves you to the partner
-      with a short transition, then gives the full rest after both. <strong>Unpair</strong> changes today's
+      with a short transition, then gives the full rest after both (the longer of the two exercises'
+      rests, whichever you finish on). <strong>Unpair</strong> changes today's
       session only, never your saved program.</li>
     <li><strong>Pair two lifts yourself.</strong> On a day your program doesn't already pair things, tap
       <strong>Superset with [the next exercise]</strong> to make one on the spot. Offered on accessory work
@@ -101,13 +112,17 @@
       wearable like WHOOP in broadcast mode — and your current heart rate shows on the rest-timer card while
       you train (tap <strong>Connect heart rate</strong>). Each workout saves your average and peak. It reads
       over Bluetooth only; nothing leaves your device.</li>
-    <li><strong>Cardio.</strong> Log Stairmaster / treadmill / other cardio any day. Tap
+    <li><strong>Cardio.</strong> Log Stairmaster / treadmill / other cardio any day. The <strong>Day</strong>
+      field defaults to today; change it to log a session you forgot, and it counts toward <em>that</em>
+      day&rsquo;s Exercise goal and cardio minutes rather than today&rsquo;s. Tap
       <strong>History</strong> to see every past session (free), and swipe or long-press one for
-      <strong>Duplicate to today</strong> to re-log it without re-typing.</li>
+      <strong>Duplicate to today</strong>, <strong>Change day</strong>, or <strong>Delete</strong>.</li>
     <li><strong>Classes.</strong> Log a studio class — Solidcore, SoulCycle, Pilates, yoga, barre. Every
       class counts toward your daily Exercise goal; flag a cardio-style class (spin) with
-      <strong>Counts as cardio</strong> so its minutes join your cardio total. Tap <strong>History</strong>
-      for past classes, with <strong>Duplicate to today</strong>.</li>
+      <strong>Counts as cardio</strong> so its minutes join your cardio total. It has the same
+      <strong>Day</strong> field, so a class you forgot can be dated too. Tap <strong>History</strong>
+      for past classes, with <strong>Duplicate to today</strong>, <strong>Change day</strong>, and
+      <strong>Delete</strong>.</li>
     <li><strong>Mobility &amp; stretching.</strong> Tap <strong>Stretch</strong> for a guided routine. The
       player holds each stretch with a countdown, chimes between holds, and auto-advances. Every pose shows
       an illustration. <span class="pro">PRO</span></li>
@@ -147,6 +162,11 @@
   <p>Your analytics lead this tab; reference <strong>Tools</strong> sit below; and settings/backup live
   behind the gear (top-right).</p>
   <ul>
+    <li><strong>Trained but didn't log it?</strong> Tap that day in the daily-basics
+      <strong>Exercise</strong> row and choose <strong>&ldquo;I trained this day&rdquo;</strong> — for a
+      sport, a hike, or a class you never logged, so an unlogged session doesn't leave a hole in your
+      streak. It's undoable, and a day that already has a logged session tells you so instead of offering
+      the tick. (Free.)</li>
     <li><strong>Insights</strong> — daily-basics consistency, body-composition trend, weekly training
       volume, muscle distribution, a steps trend, day-type mix, and records. Trends are grouped into
       Overview / Training / Nutrition / Body / Supplements.</li>
@@ -155,7 +175,12 @@
       every exercise. (The live "New PR!" moment during a workout is free.) <span class="pro">PRO</span></li>
     <li><strong>Nutrition insights</strong> — your goal's weight trajectory and how consistently you clear
       protein + calories. <span class="pro">PRO</span></li>
-    <li><strong>Tools</strong> — macro calculator, exercise library.</li>
+    <li><strong>Tools</strong> — macro calculator, exercise library. In the library you can
+      <strong>search by the equipment</strong>, not just the name — type &ldquo;cable lat pulldown&rdquo;,
+      &ldquo;dumbbell row&rdquo; or &ldquo;smith machine bench press&rdquo; and you&rsquo;ll find it even when
+      the exercise&rsquo;s own name doesn&rsquo;t mention the equipment, in any word order. The filter row
+      along the top (Barbell, Dumbbell, Machine, Cable, Bodyweight, Bands) narrows the list if you&rsquo;d
+      rather tap than type, and each entry lists every implement it can be done on.</li>
     <li><strong>Settings</strong> (gear) — backup/export/import, display preferences, rest alarm,
       supplements &amp; meds, and About.</li>
   </ul>
@@ -179,7 +204,14 @@
   here lives in <em>Workout ▸ My Program ▸ Trainers &amp; clients</em>.</p>
   <ul>
     <li><strong>Share a program</strong> — hand a client a program by QR code (in person) or file. Structure
-      only — exercises, sets, reps, rest, and any coaching cues — never your weights or history.</li>
+      only — exercises, sets, reps, rest, and any coaching cues — never your weights or history. Your client
+      just taps the <code>.coachlucas</code> file (Messages, Mail, Files or AirDrop); Coach Lucas opens it
+      and tells them what it added — or why it couldn't.</li>
+    <li><strong>Prescribe in seconds, or per side.</strong> For a hold, a carry or mobility work, give the
+      exercise a <strong>duration</strong> instead of reps — the spreadsheet template has a
+      <strong>Seconds</strong> column (leave Reps blank on those rows). For per-side work, put
+      <code>yes</code> in the <strong>Per side</strong> column. Both travel with a shared program, so your
+      client's card reads &ldquo;3 × 30s&rdquo; or &ldquo;3 × 10 /side&rdquo;.</li>
     <li><strong>Trainer tools</strong> — an authorable rep range per exercise, and the Clients view. The rep
       range travels with a shared program.</li>
     <li><strong>Send progress to your coach</strong> (free) — a client packages what they've trained
@@ -224,6 +256,6 @@
   </ul>
 
   <footer><a href="index.html">Home</a> · <a href="https://apps.apple.com/us/app/coach-lucas/id6797235432">Get it on the App Store</a> · <a href="support.html">Support</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://instagram.com/coachlucasapp">@coachlucasapp</a>
-  <span class="ver">Guide for Coach Lucas v1.1 · updated 2026-08-24</span></footer>
+  <span class="ver">Guide for Coach Lucas v1.2 · updated 2026-09-09</span></footer>
 </body>
 </html>
